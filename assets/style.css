@@ -22,7 +22,7 @@
  
   /* Reduce homepage headline size */
 .hero .color-headline {
-    font-size: clamp(32px, 3.5vw, 56px) !important;
+    font-size: clamp(30px, 2.8vw, 44px) !important;
     line-height: 1.08 !important;
 }
 
