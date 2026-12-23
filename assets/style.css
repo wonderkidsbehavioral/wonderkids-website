@@ -20,5 +20,13 @@
     padding: 10px 16px !important;
 }
  
-  
+  /* Reduce homepage headline size */
+.hero .color-headline {
+    font-size: clamp(32px, 3.5vw, 56px) !important;
+    line-height: 1.08 !important;
+}
+
+.hero .color-headline span {
+    font-size: inherit !important;
+}
 
